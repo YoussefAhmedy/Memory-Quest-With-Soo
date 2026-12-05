@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0b0a10" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="heartGrad" x1="25%" y1="15%" x2="75%" y2="88%">
+      <stop offset="0%" stop-color="#ff6cb2" />
+      <stop offset="45%" stop-color="#ff2a85" />
+      <stop offset="100%" stop-color="#d41468" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="#0b0a10" />
+  <rect width="32" height="32" rx="7" fill="url(#bgGlow)" />
+  <path
+    d="M16 25.4c-.36 0-.7-.13-.96-.38C10.1 20.42 6.8 17.2 6.8 12.85 6.8 9.9 9.05 7.7 11.9 7.7c1.66 0 3.22.82 4.1 2.13.88-1.31 2.44-2.13 4.1-2.13 2.85 0 5.1 2.2 5.1 5.15 0 4.35-3.3 7.57-8.24 12.17-.26.25-.6.38-.96.38z"
+    fill="url(#heartGrad)"
+  />
+  <ellipse cx="11.4" cy="11.6" rx="2.1" ry="1.2" transform="rotate(-28 11.4 11.6)" fill="#ff9ed0" opacity="0.72" />
+</svg>
